@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website showcasing projects, skills, and contact info."
+    />
+    <title>Harrison Nganga | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#top" class="brand" aria-label="Harrison Nganga home">Harrison<span>Nganga</span></a>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle color theme">
+            <span class="theme-icon">☀️</span>
+          </button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Education</a>
+          <a href="resume.html" target="_blank" rel="noreferrer">Resume</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="button button-small">Hire Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Junior Software Developer</p>
+            <h1>I build practical digital solutions with clean code and purpose.</h1>
+            <p class="lead">
+              I’m Harrison Nganga, a junior developer currently studying Software
+              Development at Moringa School. I’m passionate about building useful,
+              responsive, and user-friendly web applications while continuing to grow as a developer.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="button">View Projects</a>
+              <a href="resume.html" target="_blank" rel="noreferrer" class="button button-secondary">View Resume</a>
+            </div>
+            <ul class="mini-stats" aria-label="Career highlights">
+              <li><strong>1+</strong><span>Years learning</span></li>
+              <li><strong>8+</strong><span>Projects built</span></li>
+              <li><strong>Open</strong><span>To junior roles</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="profile-card">
+              <div class="avatar-ring">
+                <div class="avatar">HN</div>
+              </div>
+              <div class="card-badges">
+                <span>Frontend</span>
+                <span>Python</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="stats-panel">
+                <div>
+                  <small>Current focus</small>
+                  <strong>Building reliable, user-centered apps</strong>
+                </div>
+                <div class="progress-wrap">
+                  <label for="design-progress">Design impact</label>
+                  <div class="progress">
+                    <span id="design-progress" style="width: 92%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About</p>
+            <h2>Learning fast, building with intention, and ready to contribute.</h2>
+          </div>
+          <div class="about-content reveal">
+            <p>
+              I’m Harrison Nganga, a junior developer currently enrolled in a
+              Software Development course at Moringa School. I’m learning the core
+              skills needed to build modern, responsive, and maintainable web applications.
+            </p>
+            <p>
+              Even though I don’t have formal work experience yet, I bring strong
+              enthusiasm, a growth mindset, and a commitment to learning. I enjoy solving
+              problems, writing clean code, and creating interfaces that are easy to use and understand.
+            </p>
+            <p>
+              I also have a few projects on GitHub that demonstrate my learning, problem-solving,
+              and growing front-end development skills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section muted">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Skills and strengths I bring to every project.</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <h3>Development</h3>
+              <ul>
+                <li>HTML / CSS / JavaScript</li>
+                <li>React / Next.js</li>
+                <li>Python / Flask / Django</li>
+                <li>Responsive web apps</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <h3>Design</h3>
+              <ul>
+                <li>UI design</li>
+                <li>Wireframes & prototypes</li>
+                <li>Visual systems</li>
+                <li>User-centered thinking</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <h3>Product</h3>
+              <ul>
+                <li>Problem analysis</li>
+                <li>Feature planning</li>
+                <li>Iteration & testing</li>
+                <li>Business-focused thinking</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <h3>Collaboration</h3>
+              <ul>
+                <li>Clear communication</li>
+                <li>Remote teamwork</li>
+                <li>Agile workflows</li>
+                <li>Continuous learning</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <p class="eyebrow">Selected work</p>
+            <h2>Recent projects and work highlights.</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-thumb gradient-one"></div>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Web App</span>
+                  <span>2024</span>
+                </div>
+                <h3>Analytics Dashboard</h3>
+                <p>
+                  Built a user-friendly analytics platform that turns raw data into clear,
+                  actionable reports for business decision-making.
+                </p>
+                <a href="#">View project →</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-thumb gradient-two"></div>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>E-commerce</span>
+                  <span>2023</span>
+                </div>
+                <h3>Commerce Experience</h3>
+                <p>
+                  Designed and developed a streamlined storefront experience focused on
+                  product discovery, conversion, and mobile usability.
+                </p>
+                <a href="#">View project →</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-thumb gradient-three"></div>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Brand & UX</span>
+                  <span>2022</span>
+                </div>
+                <h3>Creative Studio Platform</h3>
+                <p>
+                  Crafted a polished digital presence and product experience that helped a
+                  growing creative brand present itself with clarity and confidence.
+                </p>
+                <a href="#">View project →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section muted">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Education & Learning</p>
+            <h2>Building a strong foundation in software development.</h2>
+          </div>
+
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <div class="timeline-date">2025 — Present</div>
+              <div class="timeline-content">
+                <h3>Software Development Program</h3>
+                <p class="company">Moringa School</p>
+                <p>
+                  Studying full-stack development, web technologies, and core programming
+                  concepts with a focus on practical project building and real-world problem solving.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">2024 — 2025</div>
+              <div class="timeline-content">
+                <h3>Self-Taught Front-End & Web Projects</h3>
+                <p class="company">Independent Learning</p>
+                <p>
+                  Built personal projects focused on responsive web design, JavaScript logic,
+                  and user-friendly interfaces while strengthening my development workflow.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">2023 — 2024</div>
+              <div class="timeline-content">
+                <h3>Continuous Coding Practice</h3>
+                <p class="company">Hands-on Learning</p>
+                <p>
+                  Improved my understanding of HTML, CSS, Python, and JavaScript by building small
+                  apps, resolving coding challenges, and learning software design fundamentals.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-shell reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something meaningful together.</h2>
+            <p>
+              I’m available for freelance work, product collaborations, and software
+              opportunities where thoughtful execution and user value matter.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:hello@harrisonnganga.dev" class="button">hello@harrisonnganga.dev</a>
+            <div class="social-links" aria-label="Social links">
+              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">LinkedIn</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub Projects</a>
+              <a href="mailto:hello@harrisonnganga.dev" aria-label="Email">Email</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Harrison Nganga. All rights reserved.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
